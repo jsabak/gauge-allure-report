@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/allure-framework/allure-go/commons v1.3.1
 	github.com/getgauge/gauge-proto/go/gauge_messages v0.0.0-20261101043915-60166a20866d
-	google.golang.org/grpc v1.86.0-dev
+	google.golang.org/grpc v1.87.0-dev
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v3 v3.0.1
 )
