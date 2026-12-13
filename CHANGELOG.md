@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2](https://github.com/jsabak/gauge-allure-report/compare/v0.1.1...v0.1.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** rebuild with Go 1.27.5 and updated Gauge protocol, Allure Go, gRPC, protobuf, and golang.org/x libraries ([a6f827d](https://github.com/jsabak/gauge-allure-report/commit/a6f827d9a5c6350fca27cc3ad94480bd61e34657))
+
 ## [0.1.1](https://github.com/jsabak/gauge-allure-report/compare/v0.1.0...v0.1.1) (2026-08-09)
 
 
