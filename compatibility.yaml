@@ -52,7 +52,7 @@ platforms:
     build:
       - x86_64
       - arm64
-    e2e: package smoke in CI
+    e2e: nightly compatibility on arm64
 platform_notes:
   - >-
     Windows arm64 is intentionally not advertised until a native Gauge runtime
