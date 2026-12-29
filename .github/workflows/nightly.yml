@@ -19,10 +19,6 @@ jobs:
             gauge: 1.6.22
             python: '3.10'
             language: python
-          - runner: macos-15
-            gauge: 1.6.35
-            python: '3.14'
-            language: python
           - runner: windows-latest
             gauge: 1.6.35
             python: '3.14'
